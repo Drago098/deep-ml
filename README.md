@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 0 problems · 0 labs · 1 math · 0 intuition
+**2** solved · 1 problems · 0 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://Drago098.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Bahdanau Additive Attention](https://www.deep-ml.com/problems/1383) | medium | 2026-12-27 | [solution](problems/1383-bahdanau-additive-attention) |
 
 ## Math
 
